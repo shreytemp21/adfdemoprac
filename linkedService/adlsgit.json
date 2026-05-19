@@ -1,0 +1,18 @@
+{
+	"name": "adlsgit",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://retaildata21.dfs.core.windows.net",
+			"accountKey": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "adlsgitakv",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "adlsgen2"
+			}
+		}
+	}
+}
